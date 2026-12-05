@@ -2,8 +2,8 @@
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import portraitImg from '../assets/pics/korbinian-portrait-patagonien.jpg';
-import ivbvLogoImg from '../assets/pics/logos/ivbv-E-Mail.jpg';
-import voebsLogoImg from '../assets/pics/logos/IVBV_Logo_National_Neu_1c.jpg'
+import ivbvLogoImg from '../assets/pics/logos/Logo_IVBV_weiß.jpg';
+import voebsLogoImg from '../assets/pics/logos/IVBV_Logo_National_Neu_3c.png';
 
 const credentials = [
   {
@@ -67,23 +67,26 @@ const credentials = [
         <p class="text-[0.975rem] text-stone-mid leading-[1.8]">
           Sicherheit, professionelle Planung und individuelle Betreuung stehen bei jeder Unternehmung an erster Stelle. Mein Ziel ist es, unvergessliche Bergerlebnisse zu schaffen und gleichzeitig Wissen, Technik und Freude am Bergsport weiterzugeben.
         </p>
-		
-		<!-- Image -->
-		<div class="flex justify-center items-center gap-20">
-		  <Image
-			  src={ivbvLogoImg}
-			  quality={80}
-			  alt="Bergführer"
-			  width={125}
-			/>
-		  <Image
-			  src={voebsLogoImg}
-			  quality={80}
-			  alt="Second Logo"
-			  width={150}
-		    />
-		</div>
-		
+
+        <div class="grid grid-cols-[minmax(0,150px)_minmax(0,125px)] justify-center items-center gap-4 sm:gap-20">
+          <Image
+            src={voebsLogoImg}
+            quality={80}
+            alt="Staatlich geprüfter Berg- und Skiführer – Österreich"
+            width={150}
+            widths={[150, 300]}
+            sizes="150px"
+          />
+          <Image
+            src={ivbvLogoImg}
+            quality={80}
+            alt="Internationale Vereinigung der Bergführerverbände (IVBV / IFMGA)"
+            width={125}
+            widths={[125, 250]}
+            sizes="125px"
+          />
+        </div>
+
         <a href="/kontakt" class="self-start mt-2 inline-flex items-center gap-2 bg-accent text-white px-8 py-3.5 text-sm font-bold uppercase tracking-[0.08em] no-underline rounded-sm transition-[background,transform] duration-200 hover:bg-accent-hover hover:-translate-y-0.5">
           Tour anfragen
         </a>

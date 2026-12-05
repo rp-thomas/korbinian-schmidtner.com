@@ -12,7 +12,7 @@ export default defineConfig({
   adapter: vercel({
     imageService: true,
     imagesConfig: {
-      sizes: [125, 150, 400, 600, 800, 1200, 1920],
+      sizes: [125, 150, 250, 300, 400, 600, 800, 1200, 1920],
     },
   }),
   integrations: [

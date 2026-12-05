@@ -11,7 +11,7 @@ const pages = [
   ['/', [hero, homepageCard, homepageCard, homepageCard, homepageCard]],
   ['/sommer', [hero, activityCard, activityCard]],
   ['/winter', [hero, activityCard, activityCard]],
-  ['/ueber-mich', [hero, { width: 125 }, { width: 150 }]],
+  ['/ueber-mich', [hero, { width: 150, widths: [150, 300] }, { width: 125, widths: [125, 250] }]],
   ['/kontakt', [hero]],
   ['/angebote/hochtouren', [hero]],
   ['/angebote/felsklettern', [hero]],
