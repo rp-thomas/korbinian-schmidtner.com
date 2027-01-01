@@ -13,17 +13,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/react": "^7.1.11",
+    "@astrojs/sitemap": "^3.7.8",
     "@astrojs/vercel": "^11.0.22",
-    "@aws-sdk/client-ses": "^3.1179.0",
+    "@aws-sdk/client-ses": "^3.1198.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "zod": "^4.6.7"
   }
